@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 
 import heroImage from "@/assets/victor-bispo-consultorio.jpg.asset.json";
+import profileImage from "@/assets/victor-bispo-perfil.png.asset.json";
 import { BookingForm } from "@/components/site/BookingForm";
 import { WhatsAppIcon } from "@/components/site/WhatsAppIcon";
 import { CLINIC, MAPS_EMBED_URL, MAPS_URL, SERVICES, type ServiceId } from "@/lib/clinic";
@@ -100,9 +101,13 @@ function Index() {
         <div className="mx-auto max-w-6xl px-4">
           <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 py-2.5 md:flex md:justify-between">
             <a href="#inicio" className="flex min-w-0 items-center gap-2.5">
-              <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-primary text-sm font-extrabold text-secondary">
-                VB
-              </span>
+              <img
+                src={profileImage.url}
+                alt=""
+                width={256}
+                height={256}
+                className="size-11 shrink-0 rounded-full object-cover ring-2 ring-primary/20"
+              />
               <span className="min-w-0 leading-tight">
                 <span className="block truncate font-extrabold text-primary">Victor Bispo</span>
                 <span className="block truncate text-xs font-medium text-muted-foreground">
