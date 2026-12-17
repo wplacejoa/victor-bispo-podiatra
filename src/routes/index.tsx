@@ -17,7 +17,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-import heroImage from "@/assets/hero-podologia.jpg.asset.json";
+import heroImage from "@/assets/victor-bispo-consultorio.jpg.asset.json";
 import { BookingForm } from "@/components/site/BookingForm";
 import { WhatsAppIcon } from "@/components/site/WhatsAppIcon";
 import { CLINIC, MAPS_EMBED_URL, MAPS_URL, SERVICES, type ServiceId } from "@/lib/clinic";
@@ -179,16 +179,16 @@ function Index() {
                 </a>
               </div>
             </div>
-            <div className="relative">
+            <div>
               <img
                 src={heroImage.url}
-                alt="Enfermeiro podiatra avaliando o pé de um paciente em consultório"
-                width={1152}
-                height={1440}
+                alt="Victor Bispo, enfermeiro podiatra, de jaleco branco em seu consultório de podologia"
+                width={1792}
+                height={1008}
                 fetchPriority="high"
-                className="aspect-4/5 w-full rounded-3xl object-cover shadow-soft md:aspect-square"
+                className="aspect-4/3 w-full rounded-3xl object-cover object-[15%_center] shadow-soft md:aspect-square md:object-[35%_center]"
               />
-              <div className="absolute right-3 bottom-3 left-3 flex items-center gap-3 rounded-2xl bg-card/95 p-3 shadow-soft backdrop-blur-sm sm:right-auto">
+              <div className="mt-3 flex items-center gap-3 rounded-2xl bg-card p-3 shadow-soft">
                 <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-secondary text-primary">
                   <Clock className="size-5" />
                 </span>
