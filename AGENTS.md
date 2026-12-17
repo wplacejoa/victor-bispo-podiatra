@@ -32,3 +32,4 @@ use the editor.
 ## Project rules
 - Clinic contact details and the service list live only in `src/lib/clinic.ts`; booking rules and the WhatsApp message in `src/lib/booking.ts` (tested in `src/test/booking.test.ts`). Why: one place to change business data.
 - Site copy is Brazilian Portuguese. Why: audience is local patients.
+- Images the site shows are committed as real files in `src/assets` and imported directly, not as `.asset.json` pointers. Why: the site is also deployed outside Lovable (Vercel), where `/__l5e/` asset URLs do not exist.

@@ -17,8 +17,8 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-import heroImage from "@/assets/victor-bispo-consultorio.jpg.asset.json";
-import profileImage from "@/assets/victor-bispo-perfil.png.asset.json";
+import heroImageUrl from "@/assets/victor-bispo-consultorio.jpg";
+import profileImageUrl from "@/assets/victor-bispo-perfil.png";
 import { BookingForm } from "@/components/site/BookingForm";
 import { WhatsAppIcon } from "@/components/site/WhatsAppIcon";
 import { CLINIC, MAPS_EMBED_URL, MAPS_URL, SERVICES, type ServiceId } from "@/lib/clinic";
@@ -102,7 +102,7 @@ function Index() {
           <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 py-2.5 md:flex md:justify-between">
             <a href="#inicio" className="flex min-w-0 items-center gap-2.5">
               <img
-                src={profileImage.url}
+                src={profileImageUrl}
                 alt=""
                 width={256}
                 height={256}
@@ -186,7 +186,7 @@ function Index() {
             </div>
             <div>
               <img
-                src={heroImage.url}
+                src={heroImageUrl}
                 alt="Victor Bispo, enfermeiro podiatra, de jaleco branco em seu consultório de podologia"
                 width={1792}
                 height={1008}
