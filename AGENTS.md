@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Clinic contact details and the service list live only in `src/lib/clinic.ts`; booking rules and the WhatsApp message in `src/lib/booking.ts` (tested in `src/test/booking.test.ts`). Why: one place to change business data.
+- Site copy is Brazilian Portuguese. Why: audience is local patients.
